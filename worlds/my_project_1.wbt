@@ -1,0 +1,68 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/adept/pioneer3/protos/Pioneer3dx.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/obstacles/protos/OilBarrel.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/CardboardBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/rocks/protos/Rock.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.008009540711460832 -0.9998178540809842 0.01732356540921043 5.417247429806253
+  position -16.671105244403883 -0.784379846934542 18.61160224802478
+}
+CardboardBox {
+  translation 5 -3 0.3
+  size 0.6 0.6 1.5
+}
+OilBarrel {
+  translation 2 -6 0.44
+  height 1.5
+}
+Wall {
+  translation -5 0 0
+  size 0.2 1 1.5
+}
+WoodenBox {
+  translation 3 5 0.3
+  size 0.6 0.6 1.5
+}
+Pioneer3dx {
+  hidden position_0_0 -0.25887242154225576
+  hidden position_0_1 365.33605316192813
+  hidden position_0_2 406.4976453291101
+  hidden rotation_1 0.4780216856513635 -0.6210858465386964 -0.6210858549961833 2.249770803982691
+  hidden position_1_0 -706.0924835857472
+  hidden rotation_2 -1 0 0 2.375729181633546
+  hidden rotation_4 0.30805524643528065 -0.30805521143473813 -0.900113299452684 1.6758371853925693
+  hidden rotation_9 -0.7019972972688796 0.7019973458625626 -0.11999800427134508 2.9027388041853004
+  translation 0 0 0.0948153
+  controller "my_controller_p1"
+  extensionSlot [
+    Lidar {
+      translation 0 0 0.2
+    }
+    InertialUnit {
+    }
+    GPS {
+    }
+  ]
+}
+RectangleArena {
+  floorSize 15 15
+  floorTileSize 1 1
+  wallHeight 1.5
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Rock {
+  translation -5 -3 0
+  scale 12
+}
